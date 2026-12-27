@@ -1,13 +1,14 @@
 title: Abigail Adegbiji
 description: Personal website and writing
-url: ""
+url: "https://aabiji.github.io"
 baseurl: ""
 markdown: kramdown
 permalink: /articles/:title/
 highlighter: rouge
-
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
 
 defaults:
   - scope:
